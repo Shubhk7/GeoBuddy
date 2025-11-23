@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App theme that inherits Material3 DayNight NoActionBar -->
+    <style name="Theme.GeoBuddy" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- optional customizations -->
+        <item name="android:statusBarColor">@color/md_theme_light_primary</item>
+        <item name="android:navigationBarColor">@color/md_theme_light_surface</item>
+    </style>
+
+</resources>
